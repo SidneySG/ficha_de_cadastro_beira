@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "487020070954",
+    "project_id": "library-app-a5c22",
+    "storage_bucket": "library-app-a5c22.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487020070954:android:60b2e43cd6878506d51b53",
+        "android_client_info": {
+          "package_name": "com.example.chokwe_forms"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "487020070954-gv64pt28rv93osqonlo4bhr73jm1kipd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr5Jy3HTQd1HEJ_Y3Lvmhjkl6I4-0xM3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "487020070954-gv64pt28rv93osqonlo4bhr73jm1kipd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
